@@ -41,3 +41,34 @@ API定義は、Typespecで記述されている。
 | 6    | TooManyRequests     | 429        |
 | 7    | NotDeletableResource| 400        |
 | 8    | ServiseMaintenance  | 503        |
+
+
+### コード規約
+
+#### バージョン管理
+
+```typespec
+enum Versions {
+  v1: "1.0.0",
+}
+```
+
+バージョン管理は、Versionsで管理している。
+定義書に変更を加えるときは、変更箇所にversionを指定する
+
+```typespec
+@added(Versions.v2)
+op addedInV2(): void;
+
+@added(Versions.v2)
+model AlsoAddedInV2 {}
+
+model Foo {
+  name: string;
+
+  @added(Versions.v3)
+  addedInV3: string;
+}
+```
+詳しくはリンク先を参照。
+[TypeSpec.Versioning](https://typespec.io/docs/libraries/versioning/reference/decorators/#_top)
