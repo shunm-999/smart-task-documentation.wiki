@@ -47,7 +47,7 @@ tsp-outputフォルダ以下になる、openapi.*.yamlから、versionの配列�
 引数に渡された出力先に対して、swagger-uiのhtmlを出力
 
 #### create_swagger_ui_page
-versionごとに、swagger-uiのpageを生死絵。
+versionごとに、swagger-uiのpageを生成。
 
 swagger-api/swagger-uiのdistフォルダ配下のファイルをコピーしたのち、<br>
 openapi.*.yamlと、index.htmlを配置している。
