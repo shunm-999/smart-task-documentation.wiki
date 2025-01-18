@@ -26,3 +26,19 @@ GithubActionsで、swagger-uiの静的ファイルをGithub Pageにアップロ�
 
 [smart-task-documentation](https://github.com/shunm-999/smart-task-documentation)のmainフォルダ配下に、<br>
 [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui)を、swagger-uiフォルダ配下にチェックアウトする。
+
+
+#### create-swagger-ui-pages.sh
+
+openapi仕様書のバージョンごとに、swagger-uiのページを生成。
+
+ - Latest : swagger-ui/
+ - [version] : swagger-ui/[version]
+
+create-swagger-ui-pages.shの中身の解説。
+
+#### extract_versions
+tsp-outputフォルダ以下になる、openapi.*.yamlから、versionの配列を取得。
+
+
+
