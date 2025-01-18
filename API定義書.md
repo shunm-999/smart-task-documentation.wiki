@@ -72,3 +72,12 @@ model Foo {
 ```
 詳しくはリンク先を参照。
 [TypeSpec.Versioning](https://typespec.io/docs/libraries/versioning/reference/decorators/#_top)
+
+### namespaceの分け方
+
+|name|description|
+|----|----|
+|EndPoints|APIのendpoint|
+|Models|Request/Responseに含まれるEntity|
+|Requests|Request|
+|Response|共通のResponse定義|
