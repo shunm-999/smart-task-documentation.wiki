@@ -24,7 +24,7 @@ GithubActionsで、swagger-uiの静的ファイルをGithub Pageにアップロ�
           ./main/.github/workflows/script/create-swagger-ui-pages.sh
 ```
 
-[smart-task-documentation](https://github.com/shunm-999/smart-task-documentation)のmainフォルダ配下に、<br>
+[smart-task-documentation](https://github.com/shunm-999/smart-task-documentation)をmainフォルダ配下に、<br>
 [swagger-api/swagger-ui](https://github.com/swagger-api/swagger-ui)を、swagger-uiフォルダ配下にチェックアウトする。
 
 
