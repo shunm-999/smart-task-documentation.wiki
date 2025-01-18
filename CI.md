@@ -1,7 +1,7 @@
 ## CIで自動化していること
  - Swagger UI を GithubPageにアップロード
  - TypeSpecから、OpenAPIのyamlファイル生成
-   - OpenAPIのyamlファイルから、rustコードを生成し、crate.ioにpublish
+   - OpenAPIのyamlファイルから、rustコードを生成し、crates.ioにpublish
 
 ### Swagger UI を GithubPageにアップロード
 
@@ -52,4 +52,20 @@ versionごとに、swagger-uiのpageを生成。
 swagger-api/swagger-uiのdistフォルダ配下のファイルをコピーしたのち、<br>
 openapi.*.yamlと、index.htmlを配置している。
 
+## OpenAPI仕様書から、rustコード生成/publish
+
+```yaml
+      - name: Publish Rust Crate
+        run: |
+          cargo login ${{ secrets.CARGO_REGISTRY_TOKEN }}
+          chmod +x main/.github/workflows/script/publish-openapi-rust-axum.sh
+          ./main/.github/workflows/script/publish-openapi-rust-axum.sh ${{ inputs.openapi_version }} ${{ inputs.rust_crate_version }}
+```
+
+### publish-openapi-rust-axum.sh
+
+1. TypeSpecから、openapi yamlを生成
+2. openapi-generatorで、rustコードを生成
+3. 生成されたCargo.tomlには、licenseの記載がないため追記する。
+4. crates.ioにpublish
 
