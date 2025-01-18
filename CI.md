@@ -38,7 +38,7 @@ openapi仕様書のバージョンごとに、swagger-uiのページを生成。
 create-swagger-ui-pages.shの中身の解説。
 
 ##### extract_versions
-tsp-outputフォルダ以下になる、openapi.*.yamlから、versionの配列を取得。
+tsp-outputフォルダ配下の、openapi.*.yamlから、versionの配列を取得。
 
 ##### extract_highest_version
 引数に渡ってきたversionの配列から、一番新しいversionを取得
