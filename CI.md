@@ -1,0 +1,3 @@
+ - Swagger UI を GithubPageにアップロード
+ - TypeSpecから、OpenAPIのyamlファイル生成
+   - OpenAPIのyamlファイルから、rustコードを生成し、crate.ioにpublish
