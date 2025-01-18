@@ -73,7 +73,7 @@ model Foo {
 詳しくはリンク先を参照。
 [TypeSpec.Versioning](https://typespec.io/docs/libraries/versioning/reference/decorators/#_top)
 
-### namespaceの分け方
+#### namespaceの分け方
 
 |name|description|
 |----|----|
