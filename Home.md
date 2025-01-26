@@ -2,6 +2,7 @@
 
 ### Swagger
 
- - [Latest](https://shunm-999.github.io/smart-task-documentation/swagger-ui)
+ - [Latest](https://shunm-999.github.io/smart-task-documentation/swagger-ui/1.1.0)
+ - [1.0.0](https://shunm-999.github.io/smart-task-documentation/swagger-ui/1.1.0)
  - [1.0.0](https://shunm-999.github.io/smart-task-documentation/swagger-ui/1.0.0)
 
